@@ -4,7 +4,7 @@
 
 # Libre-inspired Kitchen Perfumery
 
-This entry gives a complete 20g formula: 16g perfumer's alcohol plus 4g of oils totalling 100%, led by lavender and mandarin over orange blossom and jasmine, grounded with musk, vanilla, cedar, and a trace of ambergris accord. Ingredients are added base, heart, then top, with the lavender split half at the start and half on day 7 to restore its sparkle.
+Built as a 25-gram spray inspired by Libre, this version layers lavender in two additions — reserving half until the seventh day so the opening stays bright — and lists every ingredient by weight and share, with the shares adding to a full hundred percent. It walks through scent-strip checks at one, two and three weeks, a fix-it substitution if the balance drifts, how the fragrance unfolds hour by hour on skin, and a cautious skin test before regular use.
 
 Rest the bottle in a dark place for 14 days, shaking it once each day. At the day 7 checkpoint, the lavender should smell softer but still be present; patch-test on the inner elbow for 24 hours before wearing, and keep the finished perfume away from flame.
 

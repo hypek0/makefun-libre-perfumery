@@ -1,6 +1,6 @@
 import os
 
-LINE = "20g bottle: 16g perfumer's alcohol + 4g oils (100%): lavender 1.20g (30%), mandarin 0.60g (15%), orange blossom 0.50g (12.5%), jasmine 0.40g (10%), blackcurrant 0.30g (7.5%), petitgrain 0.30g (7.5%), musk 0.30g (7.5%), vanilla 0.20g (5%), cedar 0.15g (3.75%), ambergris accord 0.05g (1.25%). Add base, heart, then top; split lavender half now, half day 7 for sparkle. Rest dark 14 days, shake daily; checkpoint day 7: lavender should soften, not vanish. Patch-test inner elbow 24h; keep from flame."
+LINE = "Two-stage lavender: half now for depth, half day 7 for sparkle. 25g bottle: 20g perfumer's alcohol + 5g oils (100%). Top: lavender 1.25g (25%), mandarin 0.75g (15%), blackcurrant 0.40g (8%), petitgrain 0.40g (8%). Heart: orange blossom 0.60g (12%), jasmine 0.50g (10%). Base: musk 0.40g (8%), vanilla 0.30g (6%), cedar 0.25g (5%), ambergris accord 0.15g (3%). Mix base, heart, then top into alcohol; rest dark/cool, shake daily. Blotter: day 7 add rest of lavender, day 14 citrus softened not gone, day 21 wear-test. Too sharp? Swap 0.10g petitgrain for 0.10g vanilla next batch (total unchanged). Wear: citrus-lavender opening, white-floral heart, musky-vanilla drydown. Patch-test inner elbow 24h; stop if irritated, avoid broken skin/eyes, keep from flame."
 
 
 def main():
